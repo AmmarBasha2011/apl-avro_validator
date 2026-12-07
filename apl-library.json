@@ -1,0 +1,20 @@
+{
+  "name": "avro_validator",
+  "package": "avro-validator",
+  "version": "1.0.0",
+  "title": "مكتبة avro_validator — مكتبة avro_validator للغة APL للغة APL",
+  "description": "مكتبة avro_validator للغة APL. كلمات عربية للغة APL تلف حزمة avro_validator.",
+  "entry": "avro_validator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "avro-validator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "avro_validator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-avro_validator"
+}
